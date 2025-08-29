@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Car Price Prediction 🚗💰
 
 Predict used car prices using machine learning models with an interactive web app.
@@ -56,3 +57,6 @@ Fork → Branch → Commit → Pull Request
 ## License
 
 MIT License
+=======
+# Car-Price-Prediction
+>>>>>>> fada4fd2070c456bef0c7c82d76d0152784b2ed4
