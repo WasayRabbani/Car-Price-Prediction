@@ -1,10 +1,13 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 __pycache__/
 *.pyc
 *.pkl
 *.ipynb_checkpoints
 .env
 =======
+=======
+>>>>>>> b3f1da299bae58297152de7da0b93dd7f3590c91
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -212,4 +215,7 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+<<<<<<< HEAD
 >>>>>>> fada4fd2070c456bef0c7c82d76d0152784b2ed4
+=======
+>>>>>>> b3f1da299bae58297152de7da0b93dd7f3590c91
