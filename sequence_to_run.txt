@@ -1,0 +1,7 @@
+1. Clone the repo
+2. Install dependencies: pip install -r requirements.txt
+3. Run the app: streamlit run app/app.py
+4. Enter car details in the app to get predictions
+
+
+Note: If the Streamlit app does not run, make sure your terminal’s current directory is the folder containing app.py (or your Streamlit app file), then run the command again.
